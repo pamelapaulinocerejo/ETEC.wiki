@@ -16,4 +16,4 @@ Ex:
     PARA (i=1;i<=10;i=i+1)   
     {   
     escreva (i,"\n")   
-Neste exemplo o comando ``PARA`` inicia com a variável ``i`` valendo ``1``. Enquanto ``i`` for menor ou igual (``<=``) a ``10``, a variável ``i`` é escrita e soma-se ``1`` à variável ``i``. Quando ``i`` for maior que ``10`` passa-se à próxima sequência de comandos.
+Neste exemplo, o comando ``PARA`` inicia com a variável ``i`` valendo ``1``. Enquanto ``i`` for menor ou igual (``<=``) a ``10``, a variável ``i`` é escrita e soma-se ``1`` à variável ``i``. Quando ``i`` for maior que ``10`` passa-se à próxima sequência de comandos.
