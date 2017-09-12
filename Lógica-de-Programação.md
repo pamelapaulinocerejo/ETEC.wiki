@@ -11,3 +11,7 @@ A declaração PARA serve para executar uma série de comandos até que a condi�
     {   
     <sequência de comandos>
 
+Ex: 
+PARA (i=1;i<=10;i=i+1)   
+{   
+escreva (i,"\n")   
