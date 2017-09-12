@@ -16,4 +16,4 @@ Ex:
     PARA (i=1;i<=10;i=i+1)   
     {   
     escreva (i,"\n")   
-O comando PARA inicia com a variável i valendo 1; enquanto i for menor ou igual a 10; soma-se 1 à variável i.
+O comando PARA inicia com a variável i valendo 1; enquanto i for menor ou igual a 10; soma-se 1 à variável i; a variável é escrita como saída.
