@@ -19,44 +19,42 @@ Escrita básica:
 </html>   
 
 
-##Primeira forma de inserção CSS na própria tag: 
+### Primeira forma de inserção CSS na própria tag:    
 
 
-<!doctype html>
-<html>
-	<head>
-		<title> Minha primeira página CSS </title>
-		<style type="text/css">
-			h1{font-size:30px;font-family:arial}
-			h2{font-size:15px;font-family:courier}
-			p{font-size:8px;font-family:times new roman}
-		</style>
-	</head>
-	<body>
-	
-	<h1> Minha primeira página CSS</h1>
-	<h2> Bem- vindo a minha primeira página CSS</h2>
-	<p> Aqui você verá como funciona CSS</p>
-	</body>
-</html>
+<!doctype html>   
+<html>   
+	<head>   
+		<title> Minha primeira página CSS </title>   
+		<style type="text/css">   
+			h1{font-size:30px;font-family:arial}   
+			h2{font-size:15px;font-family:courier}   
+			p{font-size:8px;font-family:times new roman}   
+		</style>   
+	</head>   
+	<body>   
+	<h1> Minha primeira página CSS</h1>   
+	<h2> Bem- vindo a minha primeira página CSS</h2>   
+	<p> Aqui você verá como funciona CSS</p>   
+	</body>   
+</html>   
 
-##Inserção CSS dentro da tag ´´<head>´´ configura toda a página 
+### Inserção CSS dentro da tag ´´<head>´´ configura toda a página    
 
-<!doctype html>
-<html>
-	<head>
-		<meta charset="utf-8">
-		<title> Minha primeira página CSS </title>
-		<style type="text/css">
-			h1{font-size:30px;font-family:arial}
-			h2{font-size:15px;font-family:courier}
-			p{font-size:8px;font-family:times new roman}
-		</style>
-	</head>
-	<body>
-	
-	<h1> Minha primeira página CSS</h1>
-	<h2> Bem- vindo a minha primeira página CSS</h2>
-	<p> Aqui você verá como funciona CSS</p>
-	</body>
-</html>
+<!doctype html>   
+<html>   
+	<head>   
+		<meta charset="utf-8">   
+		<title> Minha primeira página CSS </title>   
+		<style type="text/css">   
+			h1{font-size:30px;font-family:arial}   
+			h2{font-size:15px;font-family:courier}   
+			p{font-size:8px;font-family:times new roman}   
+		</style>   
+	</head>   
+	<body>   
+	<h1> Minha primeira página CSS</h1>   
+	<h2> Bem- vindo a minha primeira página CSS</h2>   
+	<p> Aqui você verá como funciona CSS</p>   
+	</body>   
+</html>   
