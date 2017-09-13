@@ -1,6 +1,7 @@
 ### Revisão (12/09)
 #### Questionário 
 1. Qual a finalidade do diagrama Entidade Relacionamento? Em qual programa ele pode ser criado? 
+
   É um modelo conceitual utilizado para descrever os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos). 
 Em geral, este modelo representa de forma abstrata a estrutura que possuirá o banco de dados da aplicação.
 
