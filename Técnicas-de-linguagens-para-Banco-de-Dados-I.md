@@ -4,11 +4,12 @@
 2. Qual a finalidade do Banco de dados mySQL e da Linguagem SQL?   
 #### Revisão da Linguagem SQL
 1. Descrever o passo a passo para abrir o Banco de Dados MySQL via prompt de comando.   
+
     C:\Users\Aluno.ETECRA>cd\   
-    C:\>cd xampp   
-    C:\xampp>cd mysql   
-    C:\xampp\mysql>cd bin   
-    C:\xampp\mysql\bin>mysql -u root   
+C:\>cd xampp   
+C:\xampp>cd mysql   
+C:\xampp\mysql>cd bin   
+C:\xampp\mysql\bin>mysql -u root   
 
 #### Revisão Prática
 1. Criar o banco de dados ``lojacarro``
