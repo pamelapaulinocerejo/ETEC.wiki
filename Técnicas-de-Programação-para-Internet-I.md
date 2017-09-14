@@ -16,11 +16,8 @@ Escrita básica:
     .  
     .  
     </body>   
-</html>   
-
-
-
-### Primeira forma de inserção CSS na própria tag:    
+</html>
+#### Primeira forma de inserção CSS na própria tag:    
 
 
     <!doctype html>   
