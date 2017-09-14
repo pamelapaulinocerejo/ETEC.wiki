@@ -19,10 +19,11 @@ Escrita básica:
 </html>   
 
 
+
 ### Primeira forma de inserção CSS na própria tag:    
 
 
-<!doctype html>   
+    <!doctype html>   
 <html>   
 	<head>   
 		<title> Minha primeira página CSS </title>   
@@ -39,9 +40,10 @@ Escrita básica:
 	</body>   
 </html>   
 
+
 ### Inserção CSS dentro da tag ´´<head>´´ configura toda a página    
 
-<!doctype html>   
+    <!doctype html>   
 <html>   
 	<head>   
 		<meta charset="utf-8">   
@@ -58,3 +60,7 @@ Escrita básica:
 	<p> Aqui você verá como funciona CSS</p>   
 	</body>   
 </html>   
+
+
+***
+
