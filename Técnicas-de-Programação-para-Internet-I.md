@@ -3,7 +3,7 @@ Programada com o uso de tags = comando <_>
 
 Escrita básica:   
 
-<html>  
+    <html>     
     <head>   
        <title>nome_da_pagina</title>   
     </head>   
@@ -11,7 +11,7 @@ Escrita básica:
     .   
     .   
     .   
- todo conteúdo vem aqui   
+     todo conteúdo vem aqui   
     .   
     .  
     .  
