@@ -9,9 +9,9 @@ linguagem: Portugol
    - VERDADEIRO ou FALSO
 
 ## Operadores Matemáticos
- - +
- - -
- - *
+ - \+
+ - \-
+ - \*
  - /
  - \
  - MOD
