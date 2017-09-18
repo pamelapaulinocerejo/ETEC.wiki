@@ -1,6 +1,21 @@
 Profª Roberta   
-sofware: Portugol
+linguagem: Portugol
 
+## Tipos de dados (variáveis)
+ - Inteiro
+ - Real
+ - Caractere
+ - Lógico (Booleano)
+   - VERDADEIRO ou FALSO
+
+## Operadores Matemáticos
+ - +
+ - -
+ - *
+ - /
+ - \
+ - MOD
+ - ˆ
 ***
 
 ## Comando PARA
