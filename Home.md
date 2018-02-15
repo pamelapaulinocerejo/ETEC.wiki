@@ -1,7 +1,7 @@
 >Olá, sinta-se a vontade,  
 esta wiki tem como objetivo documentar o conteúdo do curso **Técnico em Informática** da **ETEC - Rodrigues de Abreu - Bauru**.
 
-###  módulo 1
+###  1º Módulo
 ***
 #### [[ [LOG] Lógica de Programação| [LOG] Lógica de Programação]]
 
