@@ -11,6 +11,8 @@ esta wiki tem como objetivo documentar o conteúdo do curso **Técnico em Inform
 
 #### [[Análise de Sistemas|Análise de Sistemas]]
 
+#### [[Teste|Teste]]   
+
 #### [[Gestão de Sistemas Operacionais|Gestão de Sistemas Operacionais]]
 
 #### [[Operação de Software Aplicativo|Operação de Software Aplicativo]]
