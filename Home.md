@@ -48,9 +48,9 @@ LOG|IMC|LTT|ING|AS
 
 Segunda|Terça|Quarta|Quinta|Sexta
 -------|-----|------|------|-----
-   DS1 |     |      |      |     
-   DS1 |     |      |      |   
-   PC1 |     | TOO  |      |
+   DS1 | DS1 |      |      |     
+   DS1 | DS1 |      |      |   
+   PC1 | DS1 | TOO  |      |
    TOO |     |      |      |
    TOO |     |      |      |
 
