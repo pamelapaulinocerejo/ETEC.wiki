@@ -15,10 +15,10 @@
 - Introdução a Linguagem Orientada a Objetos.
 
 - Instalação e configuração da ferramenta IDE;
-* Classes e objetos;
-* Variáveis;
-* Tipos de dados;
-* Palavras reservadas; Declaração de variáveis e conversão de dados – Componentes tipados.
+  * Classes e objetos;
+  * Variáveis;
+  * Tipos de dados;
+  * Palavras reservadas; Declaração de variáveis e conversão de dados – Componentes tipados.
 
 - Componente não-tipado: criação; utilização; manutenção.
 
@@ -29,8 +29,8 @@
 - Incremento e decremento
 
 - Métodos e escopo:
-* Declarações que retornam valores;
-* Sintaxe dos métodos; Criando um escopo local com um método; Criando um escopo de classe com uma classe.
+  * Declarações que retornam valores;
+  * Sintaxe dos métodos; Criando um escopo local com um método; Criando um escopo de classe com uma classe.
 
 - Controle de fluxo, expressões e operadores condicionais.
 
