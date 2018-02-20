@@ -30,15 +30,15 @@ LOG|IMC|LTT|ING|AS
 ### 2º Módulo
 ***
 
-[[ [] Técnica de Orientação à Objetos| [] Técnica de Orientação à Objetos]]
+[[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
 
 [[ [TPI2] Técnicas de Programação para Internet II| [TPI2] Técnicas de Programação para Internet II]]
 
 [[ [TLBD2] Técnicas de Linguagens para Banco de Dados II| [TLBD2] Técnicas de Linguagens para Banco de Dados II]]
 
-[[ [] Desenvolvimento de Software I| [] Desenvolvimento de Software I]]
+[[ [DS1] Desenvolvimento de Software I| [DS1] Desenvolvimento de Software I]]
 
-[[ [] Programação de Computadores I| [] Programação de Computadores I]]
+[[ [PC1] Programação de Computadores I| [PC1] Programação de Computadores I]]
 
 [[ [GSO2] Gestão de Sistemas Operacionais II|[GSO2] Gestão de Sistemas Operacionais II]]
 
@@ -48,4 +48,9 @@ LOG|IMC|LTT|ING|AS
 
 Segunda|Terça|Quarta|Quinta|Sexta
 -------|-----|------|------|-----
+  DS1
+  DS1
+  PC1
+  TOO
+  TOO
 
