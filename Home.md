@@ -51,6 +51,6 @@ Segunda|Terça|Quarta|Quinta|Sexta
    DS1 | DS1 |      |      |     
    DS1 | DS1 |      |      |   
    PC1 | DS1 | TOO  |      |
-   TOO |     |      |      |
-   TOO |     |      |      |
+   TOO |TLBD2|      |      |
+   TOO |TLBD2|      |      |
 
