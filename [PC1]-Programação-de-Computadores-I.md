@@ -1,7 +1,8 @@
 [Ementa do Curso](https://github.com/pamelapaulinocerejo/ETEC/wiki/Ementa-do-Curso-%5BPC1%5D)
 ***
 ### Material de Apoio
-[PDF PC3](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%203.pdf)  
+[PDF PCII](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%202.pdf)  
+[PDF PCIII](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%203.pdf)  
 ***
 ### Aulas 
 
