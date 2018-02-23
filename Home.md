@@ -48,9 +48,9 @@ LOG|IMC|LTT|ING|AS
 
 Segunda|Terça|Quarta|Quinta|Sexta
 -------|-----|------|------|-----
-   DS1 | DS1 | PTCC | PC1  |     
-   DS1 | DS1 | PTCC | PC1  |   
-   PC1 | DS1 | TOO  | GSO2 |
-   TOO |TLBD2| PC1  | GSO2 |
-   TOO |TLBD2| PC1  | GSO2 |
+   DS1 | DS1 | PTCC | PC1  | TPI1
+   DS1 | DS1 | PTCC | PC1  | TPI1  
+   PC1 | DS1 | TOO  | GSO2 | TPI1
+   TOO |TLBD2| PC1  | GSO2 | EI
+   TOO |TLBD2| PC1  | GSO2 | EI
 
