@@ -51,6 +51,6 @@ Segunda|Terça|Quarta|Quinta|Sexta
    DS1 | DS1 | PTCC | PC1  |     
    DS1 | DS1 | PTCC | PC1  |   
    PC1 | DS1 | TOO  | GSO2 |
-   TOO |TLBD2| PC1  |      |
-   TOO |TLBD2| PC1  |      |
+   TOO |TLBD2| PC1  | GSO2 |
+   TOO |TLBD2| PC1  | GSO2 |
 
