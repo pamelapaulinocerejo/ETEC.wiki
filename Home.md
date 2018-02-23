@@ -42,7 +42,7 @@ LOG|IMC|LTT|ING|AS
 
 [[ [GSO2] Gestão de Sistemas Operacionais II|[GSO2] Gestão de Sistemas Operacionais II]]
 
-[[ [] Empreendedorismo e Inovação| [] Empreendedorismo e Inovação]]
+[[ [EI] Empreendedorismo e Inovação| [EI] Empreendedorismo e Inovação]]
 
 [[ [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática]]
 
