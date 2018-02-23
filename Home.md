@@ -44,7 +44,7 @@ LOG|IMC|LTT|ING|AS
 
 [[ [] Empreendedorismo e Inovação| [] Empreendedorismo e Inovação]]
 
-[[ [] Planejamento do Trabalho de Conclusão de Curso em Informática| [] Planejamento do Trabalho de Conclusão de Curso em Informática]]
+[[ [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática]]
 
 Segunda|Terça|Quarta|Quinta|Sexta
 -------|-----|------|------|-----
