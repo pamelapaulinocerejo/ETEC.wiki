@@ -31,13 +31,13 @@
     
 ``}``  
 
-**(02)
+**(02) Crie um programa que leia quatro variáveis (nome, peso, idade, sexo) e mostre seus valores.**
 
-package exercicio02;
+``package exercicio02;``  
 
-import java.util.Scanner;
+``import java.util.Scanner;``  
 
-public class Exercicio02 {
+``public class Exercicio02 {``  
 
     public static void main(String[] args) {
         Scanner leitor = new Scanner(System.in);
@@ -58,4 +58,4 @@ public class Exercicio02 {
                 
     }
     
-}
+``}``
