@@ -9,3 +9,5 @@
 [Aula 2 - 21/02/18]()  
 [Aula 3 - 22/02/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Exerc%C3%ADcios-Aula-3---22-02-18)  
 [Aula 4 - 26/02/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-03--%5BPC%5D--26-02-18)  
+[Aula 5 - 28/02/18]()  
+[Aula 6 - 1/03/18]()  
