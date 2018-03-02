@@ -1,1 +1,2 @@
-E-mail Érika Barrado: erika_barrado@hotmail.com
+E-mail Profª Érika Barrado: erika_barrado@hotmail.com
+***
