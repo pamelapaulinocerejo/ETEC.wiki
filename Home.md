@@ -32,6 +32,33 @@ LOG|IMC|LTT|ING|AS
 
 # 2º Módulo
 ***
+### Turma A 
+
+[[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
+
+[[ [TPI2] Técnicas de Programação para Internet II| [TPI2] Técnicas de Programação para Internet II]]
+
+[[ [TLBD2] Técnicas de Linguagens para Banco de Dados II| [TLBD2] Técnicas de Linguagens para Banco de Dados II]]
+
+[[ [DS1] Desenvolvimento de Software I| [DS1] Desenvolvimento de Software I]]
+
+[[ [PC1] Programação de Computadores I| [PC1] Programação de Computadores I]]
+
+[[ [GSO2] Gestão de Sistemas Operacionais II|[GSO2] Gestão de Sistemas Operacionais II]]
+
+[[ [EI] Empreendedorismo e Inovação| [EI] Empreendedorismo e Inovação]]
+
+[[ [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática]]
+
+Segunda|Terça|Quarta|Quinta|Sexta
+-------|-----|------|------|-----
+   PC1 |TPI2 | PTCC | GSO2 | DS1
+   PC1 |TPI2 | PTCC | GSO2 | DS1  
+   GSO2|TPI2 | TOO  | PC1  | DS1
+   TOO | DS1 |TLBD2 | PC1  | EI
+   TOO | DS1 |TLBD2 | PC1  | EI
+
+***
 
 ### Turma B
 
@@ -59,30 +86,4 @@ Segunda|Terça|Quarta|Quinta|Sexta
    TOO |TLBD2| PC1  | GSO2 | EI
    TOO |TLBD2| PC1  | GSO2 | EI
 
-***
 
-### Turma A 
-
-[[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
-
-[[ [TPI2] Técnicas de Programação para Internet II| [TPI2] Técnicas de Programação para Internet II]]
-
-[[ [TLBD2] Técnicas de Linguagens para Banco de Dados II| [TLBD2] Técnicas de Linguagens para Banco de Dados II]]
-
-[[ [DS1] Desenvolvimento de Software I| [DS1] Desenvolvimento de Software I]]
-
-[[ [PC1] Programação de Computadores I| [PC1] Programação de Computadores I]]
-
-[[ [GSO2] Gestão de Sistemas Operacionais II|[GSO2] Gestão de Sistemas Operacionais II]]
-
-[[ [EI] Empreendedorismo e Inovação| [EI] Empreendedorismo e Inovação]]
-
-[[ [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática]]
-
-Segunda|Terça|Quarta|Quinta|Sexta
--------|-----|------|------|-----
-   PC1 |TPI2 | PTCC | GSO2 | DS1
-   PC1 |TPI2 | PTCC | GSO2 | DS1  
-   GSO2|TPI2 | TOO  | PC1  | DS1
-   TOO | DS1 |TLBD2 | PC1  | EI
-   TOO | DS1 |TLBD2 | PC1  | EI
