@@ -33,49 +33,49 @@ LOG|IMC|LTT|ING|AS
 
 ### Turma A 
 
-[[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
+[[ [TOOA] Técnica de Orientação à Objetos| [TOOA] Técnica de Orientação à Objetos]]
 
-[[ [TPI2] Técnicas de Programação para Internet II| [TPI2] Técnicas de Programação para Internet II]]
+[[ [TPI2A] Técnicas de Programação para Internet II| [TPI2A] Técnicas de Programação para Internet II]]
 
-[[ [TLBD2] Técnicas de Linguagens para Banco de Dados II| [TLBD2] Técnicas de Linguagens para Banco de Dados II]]
+[[ [TLBD2A] Técnicas de Linguagens para Banco de Dados II| [TLBD2A] Técnicas de Linguagens para Banco de Dados II]]
 
-[[ [DS1] Desenvolvimento de Software I| [DS1] Desenvolvimento de Software I]]
+[[ [DS1A] Desenvolvimento de Software I| [DS1A] Desenvolvimento de Software I]]
 
-[[ [PC1] Programação de Computadores I| [PC1] Programação de Computadores I]]
+[[ [PC1A] Programação de Computadores I| [PC1A] Programação de Computadores I]]
 
-[[ [GSO2] Gestão de Sistemas Operacionais II|[GSO2] Gestão de Sistemas Operacionais II]]
+[[ [GSO2A] Gestão de Sistemas Operacionais II|[GSO2A] Gestão de Sistemas Operacionais II]]
 
-[[ [EI] Empreendedorismo e Inovação| [EI] Empreendedorismo e Inovação]]
+[[ [EIA] Empreendedorismo e Inovação| [EIA] Empreendedorismo e Inovação]]
 
-[[ [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática]]
+[[ [PTCCA] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCCA] Planejamento do Trabalho de Conclusão de Curso em Informática]]
 
 Segunda|Terça|Quarta|Quinta|Sexta
 -------|-----|------|------|-----
    PC1 |TPI2 | PTCC | GSO2 | DS1
    PC1 |TPI2 | PTCC | GSO2 | DS1  
    GSO2|TPI2 | TOO  | PC1  | DS1
-   TOO | DS1 |TLBD2 | PC1  | EI
-   TOO | DS1 |TLBD2 | PC1  | EI
+   TOO | DS1 |TLBD2 | PC1  | EIA
+   TOO | DS1 |TLBD2 | PC1  | EIA
 
 ***
 
 ### Turma B
 
-[[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
+[[ [TOOB] Técnica de Orientação à Objetos| [TOOB] Técnica de Orientação à Objetos]]
 
-[[ [TPI2] Técnicas de Programação para Internet II| [TPI2] Técnicas de Programação para Internet II]]
+[[ [TPI2B] Técnicas de Programação para Internet II| [TPI2B] Técnicas de Programação para Internet II]]
 
-[[ [TLBD2] Técnicas de Linguagens para Banco de Dados II| [TLBD2] Técnicas de Linguagens para Banco de Dados II]]
+[[ [TLBD2B] Técnicas de Linguagens para Banco de Dados II| [TLBD2B] Técnicas de Linguagens para Banco de Dados II]]
 
-[[ [DS1] Desenvolvimento de Software I| [DS1] Desenvolvimento de Software I]]
+[[ [DS1B] Desenvolvimento de Software I| [DS1B] Desenvolvimento de Software I]]
 
-[[ [PC1] Programação de Computadores I| [PC1] Programação de Computadores I]]
+[[ [PC1B] Programação de Computadores I| [PC1B] Programação de Computadores I]]
 
-[[ [GSO2] Gestão de Sistemas Operacionais II|[GSO2] Gestão de Sistemas Operacionais II]]
+[[ [GSO2B] Gestão de Sistemas Operacionais II|[GSO2B] Gestão de Sistemas Operacionais II]]
 
-[[ [EI] Empreendedorismo e Inovação| [EI] Empreendedorismo e Inovação]]
+[[ [EIB] Empreendedorismo e Inovação| [EIB] Empreendedorismo e Inovação]]
 
-[[ [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática]]
+[[ [PTCCB] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCCB] Planejamento do Trabalho de Conclusão de Curso em Informática]]
 
 Segunda|Terça|Quarta|Quinta|Sexta
 -------|-----|------|------|-----
