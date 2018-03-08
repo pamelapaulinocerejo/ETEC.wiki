@@ -61,7 +61,7 @@ Segunda|Terça|Quarta|Quinta|Sexta
 
 ### Turma B
 
-[[ [TOOB] Técnica de Orientação à Objetos| [TOOB] Técnica de Orientação à Objetos]]
+[[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
 
 [[ [TPI2B] Técnicas de Programação para Internet II| [TPI2B] Técnicas de Programação para Internet II]]
 
