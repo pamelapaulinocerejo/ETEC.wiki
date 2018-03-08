@@ -63,19 +63,19 @@ Segunda|Terça|Quarta|Quinta|Sexta
 
 [[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
 
-[[ [TPI2B] Técnicas de Programação para Internet II| [TPI2B] Técnicas de Programação para Internet II]]
+[[ [TPI2] Técnicas de Programação para Internet II| [TPI2] Técnicas de Programação para Internet II]]
 
-[[ [TLBD2B] Técnicas de Linguagens para Banco de Dados II| [TLBD2B] Técnicas de Linguagens para Banco de Dados II]]
+[[ [TLBD2] Técnicas de Linguagens para Banco de Dados II| [TLBD2] Técnicas de Linguagens para Banco de Dados II]]
 
-[[ [DS1B] Desenvolvimento de Software I| [DS1B] Desenvolvimento de Software I]]
+[[ [DS1] Desenvolvimento de Software I| [DS1] Desenvolvimento de Software I]]
 
-[[ [PC1B] Programação de Computadores I| [PC1B] Programação de Computadores I]]
+[[ [PC1] Programação de Computadores I| [PC1] Programação de Computadores I]]
 
-[[ [GSO2B] Gestão de Sistemas Operacionais II|[GSO2B] Gestão de Sistemas Operacionais II]]
+[[ [GSO2] Gestão de Sistemas Operacionais II|[GSO2] Gestão de Sistemas Operacionais II]]
 
-[[ [EIB] Empreendedorismo e Inovação| [EIB] Empreendedorismo e Inovação]]
+[[ [EI] Empreendedorismo e Inovação| [EI] Empreendedorismo e Inovação]]
 
-[[ [PTCCB] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCCB] Planejamento do Trabalho de Conclusão de Curso em Informática]]
+[[ [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática| [PTCC] Planejamento do Trabalho de Conclusão de Curso em Informática]]
 
 Segunda|Terça|Quarta|Quinta|Sexta
 -------|-----|------|------|-----
