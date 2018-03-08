@@ -2,7 +2,6 @@
 esta wiki tem como objetivo documentar o conteúdo do curso **Técnico em Informática** da **ETEC - Rodrigues de Abreu - Bauru**.
 
 #  1º Módulo 
-***
 
 ### Turma B
 
@@ -31,7 +30,7 @@ LOG|IMC|LTT|ING|AS
 ***
 
 # 2º Módulo
-***
+
 ### Turma A 
 
 [[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
