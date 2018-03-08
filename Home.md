@@ -1,10 +1,10 @@
 >Olá, sinta-se a vontade,  
 esta wiki tem como objetivo documentar o conteúdo do curso **Técnico em Informática** da **ETEC - Rodrigues de Abreu - Bauru**.
 
-###  1º Módulo 
+#  1º Módulo 
 ***
 
-# Turma B
+### Turma B
 
 [[ [LOG] Lógica de Programação| [LOG] Lógica de Programação]]
 
@@ -30,10 +30,10 @@ OSA|TLBD1|TPI1|GSO1|LOG
 LOG|IMC|LTT|ING|AS
 ***
 
-### 2º Módulo
+# 2º Módulo
 ***
 
-# Turma B
+### Turma B
 
 [[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
 
@@ -61,7 +61,7 @@ Segunda|Terça|Quarta|Quinta|Sexta
 
 ***
 
-# Turma A 
+### Turma A 
 
 [[ [TOO] Técnica de Orientação à Objetos| [TOO] Técnica de Orientação à Objetos]]
 
