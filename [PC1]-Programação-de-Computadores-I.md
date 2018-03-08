@@ -7,7 +7,7 @@
 ***
 ### Aulas 
 [Aula 2 - 21/02/18]()  
-[Aula 3 - 22/02/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-3---22-02-18)  
-[Aula 4 - 26/02/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-03--%5BPC%5D--26-02-18)  
+[Aula 3 - 22/02/18]()  
+[Aula 4 - 26/02/18]()  
 [Aula 5 - 28/02/18]()  
-[Aula 6 - 1/03/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-5-01-03-18-%5Bmatematica%5D-e-%5BExemplo_matematica%5D)    
+[Aula 6 - 1/03/18]()    
