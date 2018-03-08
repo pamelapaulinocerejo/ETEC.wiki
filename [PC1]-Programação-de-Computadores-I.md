@@ -4,7 +4,7 @@
 [PDF PCI](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%201.pdf)  
 [PDF PCII](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%202.pdf)  
 [PDF PCIII](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%203.pdf)  
-[PDF PCIV]()
+[PDF PCIV](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%204.pdf)  
 ***
 ### Aulas 
 [Aula 2 - 21/02/18]()  
