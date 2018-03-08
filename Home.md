@@ -54,8 +54,8 @@ Segunda|Terça|Quarta|Quinta|Sexta
    PC1 |TPI2 | PTCC | GSO2 | DS1
    PC1 |TPI2 | PTCC | GSO2 | DS1  
    GSO2|TPI2 | TOO  | PC1  | DS1
-   TOO | DS1 |TLBD2 | PC1  | EIA
-   TOO | DS1 |TLBD2 | PC1  | EIA
+   TOO | DS1 |TLBD2 | PC1  | EI
+   TOO | DS1 |TLBD2 | PC1  | EI
 
 ***
 
