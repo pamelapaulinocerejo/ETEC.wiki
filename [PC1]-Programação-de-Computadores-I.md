@@ -13,3 +13,4 @@
 [Aula 5 - 28/02/18]()  
 [Aula 6 - 01/03/18]()    
 [Aula 7 - 08/03/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-7---08-03-18)  
+[Aula 8 - 12/03/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-8---12-03-18)  
