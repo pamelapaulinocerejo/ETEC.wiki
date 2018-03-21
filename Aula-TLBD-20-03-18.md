@@ -1,0 +1,1 @@
+Exercício pág. 42 slides
