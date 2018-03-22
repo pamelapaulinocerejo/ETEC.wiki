@@ -5,6 +5,9 @@
 [PDF PCII](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%202.pdf)  
 [PDF PCIII](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%203.pdf)  
 [PDF PCIV](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%204.pdf)  
+[PDF PC5.1](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%205.1.pdf)  
+[PDF PC5.2](https://github.com/pamelapaulinocerejo/ETEC/blob/master/PC%205.2.pdf)  
+
 ***
 ### Aulas 
 [Aula 02 - 21/02/18]()  
