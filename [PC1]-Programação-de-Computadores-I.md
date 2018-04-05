@@ -10,6 +10,9 @@
 
 ***
 ### Aulas 
+[Avaliação](https://github.com/pamelapaulinocerejo/ETEC/wiki/Avalia%C3%A7%C3%A3o)
+
+
 [Aula 02 - 21/02/18]()  
 [Aula 03 - 22/02/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-3---22-02-18)  
 [Aula 04 - 26/02/18](https://github.com/pamelapaulinocerejo/ETEC/wiki/Aula-04--%5BPC%5D--26-02-18)  
